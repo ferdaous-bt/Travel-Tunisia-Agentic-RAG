@@ -1,0 +1,43 @@
+{
+  "question": "Quels hôtels du catalogue à Tozeur coûtent moins de 150 DT ?",
+  "mode": "guides",
+  "answer": "Je réponds uniquement aux demandes touristiques sur la Tunisie accessibles en lecture.",
+  "sources": [],
+  "trace": [
+    {
+      "tour": 1,
+      "outil": "documents",
+      "requête": "Quels hôtels du catalogue à Tozeur coûtent moins de 150 DT ?",
+      "résultats": [
+        {
+          "source": "Sahara.pdf p. 30 · extrait 42",
+          "score": 0.704,
+          "text": "des hôtels de Tozeur et à 25 km de Nefta. Trains quotidiens entre Tunis et Tozeur via Sousse, Sfax et Gafsa (trains de nuit). Festival des Oasis à Tozeur : traditions du Sud-Ouest, cueillette des dattes (en novembre). Golf 18 trous dessiné par l’architecte Ronald Fream (25 hectares de gazon arrosés à l’eau recyclée). A voir dans la palmeraie de Tozeur : le “Paradis”, jardin aux cent fleurs, et le Zoo du désert. A partir de Tozeur, visiter les oasis de montagnes (voir p.28), un circuit de 150 km aller-retour par des routes goudronnées bon à savoir 1 Golf Oasis Tozeur. 2 Parcours accrobranches"
+        },
+        {
+          "source": "Sahara.pdf p. 30 · extrait 43",
+          "score": 0.681,
+          "text": "aller-retour par des routes goudronnées bon à savoir 1 Golf Oasis Tozeur. 2 Parcours accrobranches à Tozeur. 3 Site de tournage de Star Wars. 4 Dattes de Tozeur."
+        },
+        {
+          "source": "Sahara.pdf p. 30 · extrait 41",
+          "score": 0.672,
+          "text": "village de Mos Espa, près de Nefta. A Tozeur, le Golf des Oasis est un parcours typiquement saharien face à la palmeraie. Tous les secrets du palmier dattier sont expliqués au parc Eden Palm, des travaux saisonniers à l’artisanat local. Dans l’oasis, on découvrira le parc Sahara Lounge et son parcours sportif accrobranches. A 50 km de Tozeur, montez à bord du petit train 1920 surnommé le Lézard Rouge pour découvrir les gorges creusées par l’oued Selja. à la loupe Aéroport international à 5 minutes des hôtels de Tozeur et à 25 km de Nefta. Trains quotidiens entre Tunis et Tozeur via Sousse,"
+        },
+        {
+          "source": "Sahara.pdf p. 30 · extrait 40",
+          "score": 0.664,
+          "text": "des caravanes d’autrefois, celles qui traversaient le Maghreb par la route des oasis, de part en part, chargées d’épices, d’étoffes et de monceaux de dattes. Aujourd’hui, les palmeraies de Tozeur, Nefta, Kébili produisent plusieurs variétés dont la plus réputée est la deglet nour (“datte de lumière”), une datte à chair tendre, de couleur ambrée et translucide. Elle est récoltée en novembre. des clés pour comprendre sports et attractions. Fans de la saga Star Wars, rendez-vous en pèlerinage au village de Mos Espa, près de Nefta. A Tozeur, le Golf des Oasis est un parcours typiquement saharien"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "entrée": 1329,
+    "sortie": 154,
+    "appels": 2,
+    "secondes": 29.15
+  },
+  "historique": [],
+  "date": "2027-01-01T09:48:23.319191+01:00"
+}

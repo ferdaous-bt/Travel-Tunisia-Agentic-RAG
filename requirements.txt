@@ -1,0 +1,5 @@
+PyMuPDF==1.26.5
+langchain>=1,<2
+langgraph>=1,<2
+ddgs>=9,<10
+flask>=3,<4

@@ -1,0 +1,7 @@
+﻿id,entrée,sortie,appels,secondes,réponse,sources
+Q1,1163,100,2,66.89,Le site archéologique de Dougga couvre 70 hectares [1].,Culture.pdf p. 31 · extrait 14
+Q2,1302,163,2,39.38,"La superficie de Dougga est de 70 hectares (reference [2]). La Grande Mosquée de Kairouan a été reconstruite en 836, année où la mosquée initiale fondée en 670 a été reconstruite (reference [3]).",Culture.pdf p. 31 · extrait 14
+Q3,379,101,1,17.86,"Catalogue fictif (DT) — nom : Oasis Azur, prix : 120 ; nom : Dar Palmeraie, prix : 95",Catalogue fictif · tourisme.db · DT
+Q4,379,49,1,24.33,Sites retrouvés sur le Web — festivaldecarthage.tn.,https://festivaldecarthage.tn/
+Q5,1243,189,3,73.85,"Le site de Dougga couvre une superficie de 70 hectares. Catalogue fictif (DT) — nom : Les Colonnes, prix : 110.",Culture.pdf p. 31 · extrait 14 | Catalogue fictif · tourisme.db · DT
+Q6,1296,238,3,58.39,"La Grande Mosquée de Kairouan a été reconstruite en 836. Catalogue fictif (DT) — nom : Dar Bassins, prix : 130. Sites retrouvés sur le Web — festivaldecarthage.tn.",Culture.pdf p. 35 · extrait 21 | Catalogue fictif · tourisme.db · DT | https://festivaldecarthage.tn/

@@ -1,0 +1,28 @@
+{
+  "question": "Quels hôtels du catalogue à Tozeur coûtent moins de 10 DT ?",
+  "mode": "agent",
+  "answer": "Aucun résultat exploitable. Consultez le détail des recherches.",
+  "sources": [],
+  "trace": [
+    {
+      "tour": 1,
+      "outil": "sql",
+      "requête": "SELECT h.nom, h.prix FROM hotels h JOIN destinations d ON d.id=h.destination_id WHERE d.nom='Tozeur' AND h.prix<10",
+      "résultats": []
+    },
+    {
+      "tour": 2,
+      "outil": "sql",
+      "requête": "SELECT h.nom, h.prix FROM hotels h JOIN destinations d ON d.id=h.destination_id WHERE d.nom='Tozeur' AND h.prix<10",
+      "résultats": []
+    }
+  ],
+  "metrics": {
+    "entrée": 1030,
+    "sortie": 185,
+    "appels": 2,
+    "secondes": 31.39
+  },
+  "historique": [],
+  "date": "2027-01-01T09:56:26.316147+01:00"
+}

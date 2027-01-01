@@ -1,0 +1,10 @@
+﻿série,mode,n,entrée,sortie,appels,tokens,secondes_moyennes
+toutes,classique,6,4494,310,6,4804,18.55
+toutes,guides,6,5801,557,7,6358,24.78
+toutes,agent,6,12015,1866,17,13881,85.56
+documentaires,classique,2,1510,119,2,1629,26.15
+documentaires,guides,2,1774,103,2,1877,26.83
+documentaires,agent,2,5583,625,8,6208,105.7
+extension,classique,4,2984,191,4,3175,14.76
+extension,guides,4,4027,454,5,4481,23.76
+extension,agent,4,6432,1241,9,7673,75.48

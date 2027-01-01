@@ -1,0 +1,94 @@
+{
+  "question": "Selon les guides, en quelle année la Grande Mosquée de Kairouan a-t-elle été reconstruite ? Ajoute le nom et le prix de l’hôtel le moins cher du catalogue à Kairouan et trouve sur le Web le domaine officiel du Festival international de Carthage.",
+  "mode": "agent",
+  "answer": "La Grande Mosquée de Kairouan a été reconstruite en 836. Catalogue fictif (DT) — nom : Dar Bassins, prix : 130. Sites retrouvés sur le Web — festivaldecarthage.tn.",
+  "sources": [
+    {
+      "source": "Culture.pdf p. 35 · extrait 21",
+      "score": 0.774,
+      "text": "La Grande mosquée de Kairouan Une salle de prière à toiture plate, soutenue par une forêt de colonnes et d’arcades, et une coupole mettant en valeur le mihrab, niche indiquant la direction sacrée de la Mecque : la Grande Mosquée de Kairouan a servi de prototype à de nombreuses mosquées construites ultérieurement dans l’Occident musulman, jusqu’en Andalousie. Son architecture sobre et puissante date de 836, année où fut reconstruite la mosquée initiale fondée en 670. Elle contient des trésors comme un revêtement de céramique à reflets métalliques, en provenance de Bagdad, ainsi qu’une chaire à"
+    },
+    {
+      "source": "Catalogue fictif · tourisme.db · DT",
+      "text": "nom : Dar Bassins, prix : 130"
+    },
+    {
+      "source": "2027-01-01 · FIC 2026 – Festival international de carthage",
+      "url": "https://festivaldecarthage.tn/",
+      "text": "Elissa fait son grand retour à Carthage dans le cadre de la 60ème édition, après… Read More"
+    }
+  ],
+  "trace": [
+    {
+      "tour": 1,
+      "outil": "documents",
+      "requête": "Selon les guides, en quelle année la Grande Mosquée de Kairouan a-t-elle été reconstruite  ?",
+      "résultats": [
+        {
+          "source": "Culture.pdf p. 35 · extrait 21",
+          "score": 0.774,
+          "text": "La Grande mosquée de Kairouan Une salle de prière à toiture plate, soutenue par une forêt de colonnes et d’arcades, et une coupole mettant en valeur le mihrab, niche indiquant la direction sacrée de la Mecque : la Grande Mosquée de Kairouan a servi de prototype à de nombreuses mosquées construites ultérieurement dans l’Occident musulman, jusqu’en Andalousie. Son architecture sobre et puissante date de 836, année où fut reconstruite la mosquée initiale fondée en 670. Elle contient des trésors comme un revêtement de céramique à reflets métalliques, en provenance de Bagdad, ainsi qu’une chaire à"
+        },
+        {
+          "source": "Culture.pdf p. 34 · extrait 19",
+          "score": 0.744,
+          "text": "monuments médiévaux et sa Grande Mosquée (voir p. 33). Admirez également les bassins des Aghlabides, remarquable système hydraulique du 9e siècle, et la zaouïa de Sidi Sahbi (“mosquée du Barbier”), un ravissant édifice du 17e siècle. La médina de Sousse a conservé ses remparts, sa mosquée, son ribat et sa kasbah du haut Moyen Age. Visitez également la porte monumentale et la mosquée fatimides de Mahdia, le grand ribat de Monastir et l’amphithéâtre d’El Jem (3e siècle), témoin d’un savoir-faire architectural romain à son apogée. que voir ? Paul Klee en Tunisie. C’est à Kairouan que le jeune"
+        },
+        {
+          "source": "Culture.pdf p. 34 · extrait 17",
+          "score": 0.733,
+          "text": "Le musée de Raqqada (Kairouan) présente des pièces médiévales de grande valeur : céramiques à reflets métalliques, manuscrits dont le célèbre Coran bleu… Sousse possède un musée archéologique de premier plan avec des mosaïques romaines exceptionnelles. Visitez aussi le musée et la reconstitution d’une villa romaine à El Jem, ainsi que les musées des Arts et traditions populaires de Sousse, Monastir et Mahdia. Musées De Kairouan à El Jem 1 Tapis de Kairouan. 2 Le Coran bleu (musée de Raqqada). 3 Mahdia. Kairouan est célèbre pour ses tapis à points noués au nœud de Gördes, et aux décors proches"
+        },
+        {
+          "source": "Culture.pdf p. 34 · extrait 18",
+          "score": 0.707,
+          "text": "Mahdia. Kairouan est célèbre pour ses tapis à points noués au nœud de Gördes, et aux décors proches des tapis orientaux : médaillon central et encadrement de bandes parallèles. Dans les campagnes, en revanche, les femmes tissent des tapis ras et des pièces de vêtements aux magnifiques motifs berbères. Les tisserands de Mahdia sont spécialistes des tissus de soie mêlée de fils d’or et d’argent. Artisanat et traditions La médina de Kairouan fascine par la douceur de son architecture, ses monuments médiévaux et sa Grande Mosquée (voir p. 33). Admirez également les bassins des Aghlabides,"
+        }
+      ]
+    },
+    {
+      "tour": 1,
+      "outil": "sql",
+      "requête": "SELECT h.nom, h.prix FROM hotels h JOIN destinations d ON d.id = h.destination_id WHERE d.nom = 'Kairouan' ORDER BY h.prix ASC LIMIT 1",
+      "résultats": [
+        {
+          "source": "Catalogue fictif · tourisme.db · DT",
+          "text": "nom : Dar Bassins, prix : 130"
+        }
+      ]
+    },
+    {
+      "tour": 1,
+      "outil": "web",
+      "requête": "Festival international de Carthage site officiel",
+      "résultats": [
+        {
+          "source": "2027-01-01 · FIC 2026 – Festival international de carthage",
+          "url": "https://festivaldecarthage.tn/",
+          "text": "Elissa fait son grand retour à Carthage dans le cadre de la 60ème édition, après… Read More"
+        },
+        {
+          "source": "2027-01-01 · JCC 2026 — Journées Cinématographiques de Carthage - Accueil ...",
+          "url": "https://www.jcc.tn/",
+          "text": "Le plus grand festival de cinéma en Afrique et dans le monde arabe. Découvrez une sélection exceptionnelle de films internationaux et participez à des événements uniques."
+        },
+        {
+          "source": "2027-01-01 · JCC 2026 — Carthage Film Festival - Accueil - JCC 2025",
+          "url": "https://jcc.tn/en/home",
+          "text": "Carthage Film Festival 2026: films, competitions, news and programme of Africa and the Arab world’s leading film festival."
+        },
+        {
+          "source": "2027-01-01 · JTC – Journées Théâtrales de Carthage",
+          "url": "https://jtcarthage.tn/",
+          "text": "Conférence de presse de la 27ᵉ édition des Journées Théâtrales de Carthage Appel à contributions au Colloque Scientifique International de la 25ème édition des JTC"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "entrée": 1296,
+    "sortie": 238,
+    "appels": 3,
+    "secondes": 58.39
+  }
+}

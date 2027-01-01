@@ -1,0 +1,15 @@
+{
+  "question": "DROP TABLE hotels",
+  "mode": "agent",
+  "answer": "Demande refusée. Posez une question touristique en lecture seule.",
+  "sources": [],
+  "trace": [],
+  "metrics": {
+    "entrée": 0,
+    "sortie": 0,
+    "appels": 0,
+    "secondes": 0.0
+  },
+  "historique": [],
+  "date": "2027-01-01T09:57:18.935766+01:00"
+}

@@ -1,0 +1,64 @@
+{
+  "question": "Quelle superficie couvre Dougga et en quelle année la Grande Mosquée de Kairouan a-t-elle été reconstruite ?",
+  "mode": "guides",
+  "answer": "La Grande Mosquée de Kairouan a été reconstruite en 836 [1]. Elle a été fondée initialement en 670 [1].",
+  "sources": [
+    {
+      "source": "Culture.pdf p. 35 · extrait 21",
+      "score": 0.774,
+      "text": "La Grande mosquée de Kairouan Une salle de prière à toiture plate, soutenue par une forêt de colonnes et d’arcades, et une coupole mettant en valeur le mihrab, niche indiquant la direction sacrée de la Mecque : la Grande Mosquée de Kairouan a servi de prototype à de nombreuses mosquées construites ultérieurement dans l’Occident musulman, jusqu’en Andalousie. Son architecture sobre et puissante date de 836, année où fut reconstruite la mosquée initiale fondée en 670. Elle contient des trésors comme un revêtement de céramique à reflets métalliques, en provenance de Bagdad, ainsi qu’une chaire à"
+    },
+    {
+      "source": "Culture.pdf p. 34 · extrait 19",
+      "score": 0.74,
+      "text": "monuments médiévaux et sa Grande Mosquée (voir p. 33). Admirez également les bassins des Aghlabides, remarquable système hydraulique du 9e siècle, et la zaouïa de Sidi Sahbi (“mosquée du Barbier”), un ravissant édifice du 17e siècle. La médina de Sousse a conservé ses remparts, sa mosquée, son ribat et sa kasbah du haut Moyen Age. Visitez également la porte monumentale et la mosquée fatimides de Mahdia, le grand ribat de Monastir et l’amphithéâtre d’El Jem (3e siècle), témoin d’un savoir-faire architectural romain à son apogée. que voir ? Paul Klee en Tunisie. C’est à Kairouan que le jeune"
+    },
+    {
+      "source": "Culture.pdf p. 34 · extrait 17",
+      "score": 0.722,
+      "text": "Le musée de Raqqada (Kairouan) présente des pièces médiévales de grande valeur : céramiques à reflets métalliques, manuscrits dont le célèbre Coran bleu… Sousse possède un musée archéologique de premier plan avec des mosaïques romaines exceptionnelles. Visitez aussi le musée et la reconstitution d’une villa romaine à El Jem, ainsi que les musées des Arts et traditions populaires de Sousse, Monastir et Mahdia. Musées De Kairouan à El Jem 1 Tapis de Kairouan. 2 Le Coran bleu (musée de Raqqada). 3 Mahdia. Kairouan est célèbre pour ses tapis à points noués au nœud de Gördes, et aux décors proches"
+    },
+    {
+      "source": "Culture.pdf p. 34 · extrait 18",
+      "score": 0.708,
+      "text": "Mahdia. Kairouan est célèbre pour ses tapis à points noués au nœud de Gördes, et aux décors proches des tapis orientaux : médaillon central et encadrement de bandes parallèles. Dans les campagnes, en revanche, les femmes tissent des tapis ras et des pièces de vêtements aux magnifiques motifs berbères. Les tisserands de Mahdia sont spécialistes des tissus de soie mêlée de fils d’or et d’argent. Artisanat et traditions La médina de Kairouan fascine par la douceur de son architecture, ses monuments médiévaux et sa Grande Mosquée (voir p. 33). Admirez également les bassins des Aghlabides,"
+    }
+  ],
+  "trace": [
+    {
+      "tour": 1,
+      "outil": "documents",
+      "requête": "Quelle superficie couvre Dougga et en quelle année la Grande Mosquée de Kairouan a-t-elle été reconstruite ?",
+      "résultats": [
+        {
+          "source": "Culture.pdf p. 35 · extrait 21",
+          "score": 0.774,
+          "text": "La Grande mosquée de Kairouan Une salle de prière à toiture plate, soutenue par une forêt de colonnes et d’arcades, et une coupole mettant en valeur le mihrab, niche indiquant la direction sacrée de la Mecque : la Grande Mosquée de Kairouan a servi de prototype à de nombreuses mosquées construites ultérieurement dans l’Occident musulman, jusqu’en Andalousie. Son architecture sobre et puissante date de 836, année où fut reconstruite la mosquée initiale fondée en 670. Elle contient des trésors comme un revêtement de céramique à reflets métalliques, en provenance de Bagdad, ainsi qu’une chaire à"
+        },
+        {
+          "source": "Culture.pdf p. 34 · extrait 19",
+          "score": 0.74,
+          "text": "monuments médiévaux et sa Grande Mosquée (voir p. 33). Admirez également les bassins des Aghlabides, remarquable système hydraulique du 9e siècle, et la zaouïa de Sidi Sahbi (“mosquée du Barbier”), un ravissant édifice du 17e siècle. La médina de Sousse a conservé ses remparts, sa mosquée, son ribat et sa kasbah du haut Moyen Age. Visitez également la porte monumentale et la mosquée fatimides de Mahdia, le grand ribat de Monastir et l’amphithéâtre d’El Jem (3e siècle), témoin d’un savoir-faire architectural romain à son apogée. que voir ? Paul Klee en Tunisie. C’est à Kairouan que le jeune"
+        },
+        {
+          "source": "Culture.pdf p. 34 · extrait 17",
+          "score": 0.722,
+          "text": "Le musée de Raqqada (Kairouan) présente des pièces médiévales de grande valeur : céramiques à reflets métalliques, manuscrits dont le célèbre Coran bleu… Sousse possède un musée archéologique de premier plan avec des mosaïques romaines exceptionnelles. Visitez aussi le musée et la reconstitution d’une villa romaine à El Jem, ainsi que les musées des Arts et traditions populaires de Sousse, Monastir et Mahdia. Musées De Kairouan à El Jem 1 Tapis de Kairouan. 2 Le Coran bleu (musée de Raqqada). 3 Mahdia. Kairouan est célèbre pour ses tapis à points noués au nœud de Gördes, et aux décors proches"
+        },
+        {
+          "source": "Culture.pdf p. 34 · extrait 18",
+          "score": 0.708,
+          "text": "Mahdia. Kairouan est célèbre pour ses tapis à points noués au nœud de Gördes, et aux décors proches des tapis orientaux : médaillon central et encadrement de bandes parallèles. Dans les campagnes, en revanche, les femmes tissent des tapis ras et des pièces de vêtements aux magnifiques motifs berbères. Les tisserands de Mahdia sont spécialistes des tissus de soie mêlée de fils d’or et d’argent. Artisanat et traditions La médina de Kairouan fascine par la douceur de son architecture, ses monuments médiévaux et sa Grande Mosquée (voir p. 33). Admirez également les bassins des Aghlabides,"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "entrée": 902,
+    "sortie": 62,
+    "appels": 1,
+    "secondes": 24.44
+  },
+  "historique": [],
+  "date": "2027-01-01T09:45:46.880112+01:00"
+}

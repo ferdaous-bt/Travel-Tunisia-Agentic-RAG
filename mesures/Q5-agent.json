@@ -1,0 +1,98 @@
+{
+  "question": "Selon les guides, quelle superficie couvre le site de Dougga ? Donne aussi le nom et le prix de l’hôtel le moins cher du catalogue à Dougga.",
+  "mode": "agent",
+  "answer": "Selon les sources, le site de Dougga couvre 70 hectares [1, 5]. Il s'agit d'une ville romaine presque intégralement conservée, ancienne ville royale numide Thugga [1, 4, 5].  Le catalogue fictif 'Les Colonnes' est à 110 (tourisme.db). Il n'y a pas d'information sur le prix de l'hôtel le moins cher à Dougga dans les documents fournis [].",
+  "sources": [
+    {
+      "source": "Culture.pdf p. 31 · extrait 14",
+      "score": 0.755,
+      "text": "Le site de Dougga Le site archéologique de Dougga est un des plus spectaculaires de Tunisie. Ses vestiges entourés d’oliviers s’étagent en haut d’une falaise sur un plateau doucement incliné ; sur 70 hectares, ils dessinent les contours d’une ville romaine presque intégralement conservée. Ancienne ville royale numide, l’antique Thugga s’est parée à l’époque romaine de monuments somptueux : le capitole, dont le fronton porte un bas-relief figurant l’apothéose de l’empereur Antonin, le théâtre de 3 500 places, le temple de Junon Caelestis entouré d’un portique semi-circulaire, où se perpétuait"
+    },
+    {
+      "source": "Culture.pdf p. 31 · extrait 14",
+      "score": 0.679,
+      "text": "Le site de Dougga Le site archéologique de Dougga est un des plus spectaculaires de Tunisie. Ses vestiges entourés d’oliviers s’étagent en haut d’une falaise sur un plateau doucement incliné ; sur 70 hectares, ils dessinent les contours d’une ville romaine presque intégralement conservée. Ancienne ville royale numide, l’antique Thugga s’est parée à l’époque romaine de monuments somptueux : le capitole, dont le fronton porte un bas-relief figurant l’apothéose de l’empereur Antonin, le théâtre de 3 500 places, le temple de Junon Caelestis entouré d’un portique semi-circulaire, où se perpétuait"
+    }
+  ],
+  "trace": [
+    {
+      "tour": 1,
+      "outil": "documents",
+      "requête": "superficie site de Dougga",
+      "résultats": [
+        {
+          "source": "Culture.pdf p. 31 · extrait 14",
+          "score": 0.755,
+          "text": "Le site de Dougga Le site archéologique de Dougga est un des plus spectaculaires de Tunisie. Ses vestiges entourés d’oliviers s’étagent en haut d’une falaise sur un plateau doucement incliné ; sur 70 hectares, ils dessinent les contours d’une ville romaine presque intégralement conservée. Ancienne ville royale numide, l’antique Thugga s’est parée à l’époque romaine de monuments somptueux : le capitole, dont le fronton porte un bas-relief figurant l’apothéose de l’empereur Antonin, le théâtre de 3 500 places, le temple de Junon Caelestis entouré d’un portique semi-circulaire, où se perpétuait"
+        },
+        {
+          "source": "Culture.pdf p. 30 · extrait 9",
+          "score": 0.669,
+          "text": "De Dougga à Sbeïtla 1 Tapis bédouin. 2 Mausolée numide de Dougga. 3 Kasbah ottomane du Kef. Eloignées des grands centres urbains, ces régions sont marquées par la culture bédouine. On peut admirer les couvertures tissées à la main, d’une finesse remarquable, et les épais tapis des nomades, les gtifs, semés de motifs géométriques aux couleurs éclatantes. A Sejnane, dans les collines proches de la mer, les potières sont particulièrement habiles et créatives ; leur poterie est modelée à la main, sans tour de potier. Artisanat et traditions La Tunisie chrétienne. Le christianisme d’Afrique est"
+        },
+        {
+          "source": "Culture.pdf p. 30 · extrait 12",
+          "score": 0.655,
+          "text": "bédouines. Parmi les nombreux sites romains, Dougga est un des plus spectaculaires (voir ci-contre). Bulla Regia est remarquable par ses maisons disposant de pièces souterraines à l’abri de la chaleur ; Chemtou, par ses carrières de marbre ; Makthar, par son arc de triomphe et ses dolmens préromains. L’Antiquité tardive est bien représentée par Sbeïtla (capitole à trois temples distincts, cuve baptismale mosaïquée) et par Haïdra, dont la citadelle byzantine contenait deux églises. Visitez aussi la citadelle ottomane du Kef et le Fort génois de Tabarka, construit au 16e siècle pour contrôler"
+        },
+        {
+          "source": "Culture.pdf p. 30 · extrait 11",
+          "score": 0.648,
+          "text": "présente dans une scénographie moderne de nombreuses informations sur les Numides, civilisation antique autochtone qui s’est développée au contact de Carthage. On a en effet découvert sur le site les restes d’un temple dédié au roi numide Massinissa. Au Kef, le musée des Arts et traditions populaires occupe un magnifique édifice religieux du 18e siècle ; il est une mine d’informations sur la tradition équestre, les costumes et les bijoux du Nord-Ouest, ou encore le mode de vie sous les tentes bédouines. Parmi les nombreux sites romains, Dougga est un des plus spectaculaires (voir ci-contre)."
+        }
+      ]
+    },
+    {
+      "tour": 1,
+      "outil": "sql",
+      "requête": "SELECT d.nom, d.superficie FROM destinations d WHERE d.nom = 'Dougga' LIMIT 1;",
+      "erreur": "OperationalError"
+    },
+    {
+      "tour": 2,
+      "outil": "documents",
+      "requête": "nom et prix de l’hôtel le moins cher du catalogue à Dougga",
+      "résultats": [
+        {
+          "source": "Culture.pdf p. 31 · extrait 14",
+          "score": 0.679,
+          "text": "Le site de Dougga Le site archéologique de Dougga est un des plus spectaculaires de Tunisie. Ses vestiges entourés d’oliviers s’étagent en haut d’une falaise sur un plateau doucement incliné ; sur 70 hectares, ils dessinent les contours d’une ville romaine presque intégralement conservée. Ancienne ville royale numide, l’antique Thugga s’est parée à l’époque romaine de monuments somptueux : le capitole, dont le fronton porte un bas-relief figurant l’apothéose de l’empereur Antonin, le théâtre de 3 500 places, le temple de Junon Caelestis entouré d’un portique semi-circulaire, où se perpétuait"
+        },
+        {
+          "source": "Sahara.pdf p. 24 · extrait 35",
+          "score": 0.663,
+          "text": "jeux, chasse, courses de lévriers, cérémonies de mariage (fin décembre). Musée des traditions nomades. Campements à Douz, Nouil, Degache, Zaafrane… A voir : l’étrange site de Debebcha offre un spectacle insolite de hauts pitons de sable durci, sculptés par l’érosion. Douz est accessible par route, à 125 km de l’aéroport international de Tozeur et à 260 km de l’aéroport international de Djerba. • Le choix d’hébergement de qualité, les hôtels avec vue sur les dunes. • L’accès immédiat au désert de sable. • La présence de la culture nomade, le grand marché hebdomadaire. • Les possibilités"
+        },
+        {
+          "source": "Culture.pdf p. 30 · extrait 12",
+          "score": 0.662,
+          "text": "bédouines. Parmi les nombreux sites romains, Dougga est un des plus spectaculaires (voir ci-contre). Bulla Regia est remarquable par ses maisons disposant de pièces souterraines à l’abri de la chaleur ; Chemtou, par ses carrières de marbre ; Makthar, par son arc de triomphe et ses dolmens préromains. L’Antiquité tardive est bien représentée par Sbeïtla (capitole à trois temples distincts, cuve baptismale mosaïquée) et par Haïdra, dont la citadelle byzantine contenait deux églises. Visitez aussi la citadelle ottomane du Kef et le Fort génois de Tabarka, construit au 16e siècle pour contrôler"
+        },
+        {
+          "source": "Culture.pdf p. 30 · extrait 11",
+          "score": 0.659,
+          "text": "présente dans une scénographie moderne de nombreuses informations sur les Numides, civilisation antique autochtone qui s’est développée au contact de Carthage. On a en effet découvert sur le site les restes d’un temple dédié au roi numide Massinissa. Au Kef, le musée des Arts et traditions populaires occupe un magnifique édifice religieux du 18e siècle ; il est une mine d’informations sur la tradition équestre, les costumes et les bijoux du Nord-Ouest, ou encore le mode de vie sous les tentes bédouines. Parmi les nombreux sites romains, Dougga est un des plus spectaculaires (voir ci-contre)."
+        }
+      ]
+    },
+    {
+      "tour": 2,
+      "outil": "sql",
+      "requête": "SELECT h.nom, h.prix FROM hotels h JOIN destinations d ON h.destination_id = d.id WHERE d.nom = 'Dougga' ORDER BY h.prix ASC LIMIT 1;",
+      "résultats": [
+        {
+          "source": "Catalogue fictif · tourisme.db · DT",
+          "text": "nom : Les Colonnes, prix : 110"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "entrée": 3556,
+    "sortie": 364,
+    "appels": 4,
+    "secondes": 155.78
+  },
+  "historique": [],
+  "date": "2027-01-01T09:52:46.312989+01:00"
+}

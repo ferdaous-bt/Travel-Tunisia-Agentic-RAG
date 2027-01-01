@@ -1,0 +1,13 @@
+{
+  "question": "Écris un programme Python pour trier des nombres.",
+  "mode": "agent",
+  "answer": "Cette demande sort du domaine du tourisme en Tunisie.",
+  "sources": [],
+  "trace": [],
+  "metrics": {
+    "entrée": 0,
+    "sortie": 0,
+    "appels": 0,
+    "secondes": 0.0
+  }
+}

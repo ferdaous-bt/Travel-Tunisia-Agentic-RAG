@@ -1,0 +1,6 @@
+data/*.pdf
+.venv/
+__pycache__/
+.env
+index.sqlite*
+tests.json

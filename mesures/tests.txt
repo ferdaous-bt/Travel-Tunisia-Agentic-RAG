@@ -1,0 +1,18 @@
+test_affichage (test_agent.Robustesse.test_affichage) ... ok
+test_conversation (test_agent.Robustesse.test_conversation) ... ok
+test_hors_perimetre (test_agent.Robustesse.test_hors_perimetre) ... ok
+test_panne_ollama (test_agent.Robustesse.test_panne_ollama) ... ok
+test_panne_web (test_agent.Robustesse.test_panne_web) ... ok
+test_references_invalides (test_agent.Robustesse.test_references_invalides) ... ok
+test_schema_sql (test_agent.Robustesse.test_schema_sql) ... ok
+test_sql_reformule_apres_erreur (test_agent.Robustesse.test_sql_reformule_apres_erreur) ... ok
+test_guides (test_agent.Tests.test_guides) ... ok
+test_limit (test_agent.Tests.test_limit) ... ok
+test_multi (test_agent.Tests.test_multi) ... ok
+test_session (test_agent.Tests.test_session) ... ok
+test_sql (test_agent.Tests.test_sql) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.524s
+
+OK

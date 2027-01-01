@@ -1,0 +1,32 @@
+{
+  "question": "Quel est le prix moyen des hôtels du catalogue à Tozeur ?",
+  "mode": "agent",
+  "answer": "Catalogue fictif (DT) — AVG(prix) : 135.0",
+  "sources": [
+    {
+      "source": "Catalogue fictif · tourisme.db · DT",
+      "text": "AVG(prix) : 135.0"
+    }
+  ],
+  "trace": [
+    {
+      "tour": 1,
+      "outil": "sql",
+      "requête": "SELECT AVG(prix) FROM hotels WHERE destination_id = (SELECT id FROM destinations WHERE nom='Tozeur')",
+      "résultats": [
+        {
+          "source": "Catalogue fictif · tourisme.db · DT",
+          "text": "AVG(prix) : 135.0"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "entrée": 463,
+    "sortie": 75,
+    "appels": 1,
+    "secondes": 23.38
+  },
+  "historique": [],
+  "date": "2027-01-01T09:55:54.883404+01:00"
+}

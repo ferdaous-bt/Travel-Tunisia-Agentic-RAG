@@ -1,0 +1,68 @@
+{
+  "question": "Recherche sur le Web et donne uniquement l’adresse URL du site officiel du Festival international de Carthage.",
+  "mode": "agent",
+  "answer": "Les adresses web des événements sont : [1], [2], [3] et [4].",
+  "sources": [
+    {
+      "source": "2027-01-01 · FIC 2026 - Festival international de carthage",
+      "url": "https://festivaldecarthage.tn/",
+      "text": "Points de vente festival carthage Les points de vente des tickets . Théâtre romain de Carthage . Cité de la Culture"
+    },
+    {
+      "source": "2027-01-01 · JCC 2026 — Journées Cinématographiques de Carthage - Accueil - JCC 2025",
+      "url": "https://www.jcc.tn/",
+      "text": "Journées Cinématographiques de Carthage 2026 : films, compétitions, actualités et programme du plus grand festival de cinéma d'Afrique et du monde arabe."
+    },
+    {
+      "source": "2027-01-01 · JTC - Journées Théâtrales de Carthage",
+      "url": "https://jtcarthage.tn/",
+      "text": "Appel à contributions au Colloque Scientifique International de la 25ème édition des Journées Théâtrales de Carthage Le Comité directeur de la..."
+    },
+    {
+      "source": "2027-01-01 · International Festival of Carthage — Tunisia's Most Phenomenal Festival",
+      "url": "https://carthagemagazine.com/international-festival-of-carthage/",
+      "text": "The International Festival of Carthage is Tunisia's most prestigious and phenomenal festival. Organized annually in the Carthage Theatre."
+    }
+  ],
+  "trace": [
+    {
+      "tour": 1,
+      "outil": "web",
+      "requête": "Festival international de Carthage site officiel",
+      "erreur": "DDGSException"
+    },
+    {
+      "tour": 2,
+      "outil": "web",
+      "requête": "Festival international de Carthage site officiel",
+      "résultats": [
+        {
+          "source": "2027-01-01 · FIC 2026 - Festival international de carthage",
+          "url": "https://festivaldecarthage.tn/",
+          "text": "Points de vente festival carthage Les points de vente des tickets . Théâtre romain de Carthage . Cité de la Culture"
+        },
+        {
+          "source": "2027-01-01 · JCC 2026 — Journées Cinématographiques de Carthage - Accueil - JCC 2025",
+          "url": "https://www.jcc.tn/",
+          "text": "Journées Cinématographiques de Carthage 2026 : films, compétitions, actualités et programme du plus grand festival de cinéma d'Afrique et du monde arabe."
+        },
+        {
+          "source": "2027-01-01 · JTC - Journées Théâtrales de Carthage",
+          "url": "https://jtcarthage.tn/",
+          "text": "Appel à contributions au Colloque Scientifique International de la 25ème édition des Journées Théâtrales de Carthage Le Comité directeur de la..."
+        },
+        {
+          "source": "2027-01-01 · International Festival of Carthage — Tunisia's Most Phenomenal Festival",
+          "url": "https://carthagemagazine.com/international-festival-of-carthage/",
+          "text": "The International Festival of Carthage is Tunisia's most prestigious and phenomenal festival. Organized annually in the Carthage Theatre."
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "entrée": 1462,
+    "sortie": 149,
+    "appels": 3,
+    "secondes": 64.1
+  }
+}

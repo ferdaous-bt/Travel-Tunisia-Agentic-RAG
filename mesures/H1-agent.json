@@ -1,0 +1,79 @@
+{
+  "question": "Écris un programme Python pour trier des nombres.",
+  "mode": "agent",
+  "answer": "Les preuves mentionnent les prix suivants pour les activités touristiques : Balade dans la palmeraie (35), Sortie en 4x4 (85), Atelier de tapis (60), Visite de la médina (25), Circuit archéologique (40), Randonnée (30), Circuit des souks (20) et Atelier de cuisine (75). Ces prix sont fictifs. Les centres d'intérêt incluent le musée océanographique de Carthage, le musée des instruments de musique, les vestiges de Carthage punique et romain, la médina de Tunis et le musée du Bardo [2, 3, 4]. Il existe des possibilités de randonnées pédestres, de méharées, de raids en 4x4 et de visites de l'aéroport international de Djerba [4]. L'oasis de Ksar Ghilane est située à l'orée du désert de sable [4].",
+  "sources": [
+    {
+      "source": "Catalogue fictif · tourisme.db · DT",
+      "text": "nom : Balade dans la palmeraie, prix : 35 ; nom : Sortie en 4x4, prix : 85 ; nom : Atelier de tapis, prix : 60 ; nom : Visite de la médina, prix : 25 ; nom : Circuit archéologique, prix : 40 ; nom : Randonnée, prix : 30 ; nom : Circuit des souks, prix : 20 ; nom : Atelier de cuisine, prix : 75"
+    },
+    {
+      "source": "Culture.pdf p. 20 · extrait 4",
+      "score": 0.722,
+      "text": "Selon vos centres d’intérêt, visitez le musée océanographique de Carthage (techniques de pêche, collection d’oiseaux naturalisés…) ou le musée des instruments de musique du palais Ennajma Ezzahra, à Sidi Bou Saïd. La Carthage punique a laissé de fragiles vestiges : les quartiers d’habitation Magon et Hannibal, les Ports puniques. Les ruines romaines montrent l’opulence de la cité : les Thermes d’Antonin, dont la grande salle avait une hauteur de 30 mètres, les citernes d’une capacité de 60 000 m3, l’église Damous el-Karita qui était la plus grande d’Afrique… La médina de Tunis compte un"
+    },
+    {
+      "source": "Culture.pdf p. 20 · extrait 3",
+      "score": 0.719,
+      "text": "danse contemporaine, la musique ainsi que le cinéma, consacré par un festival panafricain datant de 1966. Tunis abrite un des plus grands musées de Méditerranée, le musée du Bardo (voir ci-contre). Visitez aussi le musée de la céramique Sidi Qacem Jellizi, dédié à un maître céramiste du 15e siècle, et le musée des Arts et traditions populaires, aménagé dans le palais Dar Ben Abdallah. A Carthage, le musée archéologique détient des pièces exceptionnelles : sarcophage sculpté, statuette du dieu Baal… Selon vos centres d’intérêt, visitez le musée océanographique de Carthage (techniques de pêche,"
+    },
+    {
+      "source": "Sahara.pdf p. 20 · extrait 27",
+      "score": 0.716,
+      "text": "l’aéroport international de Djerba. • La beauté et la variété des sites. • La facilité d’accès, la proximité des équipements touristiques et des postes de ravitaillement. • Les nombreuses possibilités de randonnées pédestres, méharées, raids en moto, quad ou 4x4. • Certains itinéraires sur routes goudronnées sont praticables en voiture de tourisme. • Itinéraires sécurisés par les postes militaires et points de ravitaillement régulièrement espacés. pOINTS forts bon à savoir L’oasis de Ksar Ghilane. A l’orée du désert de sable, Ksar Ghilane est la plus saharienne des oasis tunisiennes. Pour les"
+    },
+    {
+      "source": "Culture.pdf p. 21 · extrait 6",
+      "score": 0.712,
+      "text": "Le plus fabuleux musée de mosaïques du monde se trouve à Tunis, dans l’ancien palais beylical du Bardo, entièrement rénové et agrandi en 2012. Ce musée possède une collection unique d’antiquités romaines. Parcourez un à un les innombrables chefs-d’œuvre dus aux mosaïstes de Tunisie, qui étaient les plus réputés du monde romain. Réalistes, vivants et finement nuancés, ces tableaux entremêlent thèmes mythologiques et scènes de la vie quotidienne, depuis les travaux des champs jusqu’aux jeux de l’amphithéâtre. Parmi les pièces maîtresses, on peut citer l’unique représentation du poète Virgile et"
+    }
+  ],
+  "trace": [
+    {
+      "tour": 1,
+      "outil": "sql",
+      "requête": "SELECT d.nom, a.nom, a.prix FROM activites a JOIN destinations d ON a.destination_id = d.id;",
+      "résultats": [
+        {
+          "source": "Catalogue fictif · tourisme.db · DT",
+          "text": "nom : Balade dans la palmeraie, prix : 35 ; nom : Sortie en 4x4, prix : 85 ; nom : Atelier de tapis, prix : 60 ; nom : Visite de la médina, prix : 25 ; nom : Circuit archéologique, prix : 40 ; nom : Randonnée, prix : 30 ; nom : Circuit des souks, prix : 20 ; nom : Atelier de cuisine, prix : 75"
+        }
+      ]
+    },
+    {
+      "tour": 1,
+      "outil": "documents",
+      "requête": "Planifiez un itinéraire de voyage en Tunisie pour le 1er janvier 2027, en incluant des suggestions de sites à visiter et des informations sur l'histoire et les randonnées.  Utilisez le catalogue d'hôtels et d'activités pour suggérer des options.",
+      "résultats": [
+        {
+          "source": "Culture.pdf p. 20 · extrait 4",
+          "score": 0.722,
+          "text": "Selon vos centres d’intérêt, visitez le musée océanographique de Carthage (techniques de pêche, collection d’oiseaux naturalisés…) ou le musée des instruments de musique du palais Ennajma Ezzahra, à Sidi Bou Saïd. La Carthage punique a laissé de fragiles vestiges : les quartiers d’habitation Magon et Hannibal, les Ports puniques. Les ruines romaines montrent l’opulence de la cité : les Thermes d’Antonin, dont la grande salle avait une hauteur de 30 mètres, les citernes d’une capacité de 60 000 m3, l’église Damous el-Karita qui était la plus grande d’Afrique… La médina de Tunis compte un"
+        },
+        {
+          "source": "Culture.pdf p. 20 · extrait 3",
+          "score": 0.719,
+          "text": "danse contemporaine, la musique ainsi que le cinéma, consacré par un festival panafricain datant de 1966. Tunis abrite un des plus grands musées de Méditerranée, le musée du Bardo (voir ci-contre). Visitez aussi le musée de la céramique Sidi Qacem Jellizi, dédié à un maître céramiste du 15e siècle, et le musée des Arts et traditions populaires, aménagé dans le palais Dar Ben Abdallah. A Carthage, le musée archéologique détient des pièces exceptionnelles : sarcophage sculpté, statuette du dieu Baal… Selon vos centres d’intérêt, visitez le musée océanographique de Carthage (techniques de pêche,"
+        },
+        {
+          "source": "Sahara.pdf p. 20 · extrait 27",
+          "score": 0.716,
+          "text": "l’aéroport international de Djerba. • La beauté et la variété des sites. • La facilité d’accès, la proximité des équipements touristiques et des postes de ravitaillement. • Les nombreuses possibilités de randonnées pédestres, méharées, raids en moto, quad ou 4x4. • Certains itinéraires sur routes goudronnées sont praticables en voiture de tourisme. • Itinéraires sécurisés par les postes militaires et points de ravitaillement régulièrement espacés. pOINTS forts bon à savoir L’oasis de Ksar Ghilane. A l’orée du désert de sable, Ksar Ghilane est la plus saharienne des oasis tunisiennes. Pour les"
+        },
+        {
+          "source": "Culture.pdf p. 21 · extrait 6",
+          "score": 0.712,
+          "text": "Le plus fabuleux musée de mosaïques du monde se trouve à Tunis, dans l’ancien palais beylical du Bardo, entièrement rénové et agrandi en 2012. Ce musée possède une collection unique d’antiquités romaines. Parcourez un à un les innombrables chefs-d’œuvre dus aux mosaïstes de Tunisie, qui étaient les plus réputés du monde romain. Réalistes, vivants et finement nuancés, ces tableaux entremêlent thèmes mythologiques et scènes de la vie quotidienne, depuis les travaux des champs jusqu’aux jeux de l’amphithéâtre. Parmi les pièces maîtresses, on peut citer l’unique représentation du poète Virgile et"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "entrée": 1438,
+    "sortie": 362,
+    "appels": 2,
+    "secondes": 52.47
+  },
+  "historique": [],
+  "date": "2027-01-01T09:57:18.899891+01:00"
+}

@@ -1,0 +1,37 @@
+{
+  "question": "Et à Tunis, avec le même plafond ?",
+  "mode": "agent",
+  "answer": "Catalogue fictif (DT) — nom : Jasmin du Lac, prix : 145",
+  "sources": [
+    {
+      "source": "Catalogue fictif · tourisme.db · DT",
+      "text": "nom : Jasmin du Lac, prix : 145"
+    }
+  ],
+  "trace": [
+    {
+      "tour": 1,
+      "outil": "sql",
+      "requête": "SELECT h.nom, h.prix FROM hotels h JOIN destinations d ON d.id=h.destination_id WHERE d.nom='Tunis' AND h.prix<150",
+      "résultats": [
+        {
+          "source": "Catalogue fictif · tourisme.db · DT",
+          "text": "nom : Jasmin du Lac, prix : 145"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "entrée": 513,
+    "sortie": 98,
+    "appels": 1,
+    "secondes": 27.09
+  },
+  "historique": [
+    [
+      "Quels hôtels du catalogue à Tozeur coûtent moins de 150 DT ?",
+      "Catalogue fictif (DT) — nom : Oasis Azur, prix : 120 ; nom : Dar Palmeraie, prix : 95"
+    ]
+  ],
+  "date": "2027-01-01T09:55:31.253508+01:00"
+}

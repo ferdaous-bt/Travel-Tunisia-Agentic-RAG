@@ -1,0 +1,54 @@
+{
+  "question": "Quelle superficie couvre le site archéologique de Dougga ?",
+  "mode": "classique",
+  "answer": "Le site archéologique de Dougga s'étend sur 70 hectares et présente des vestiges d'une ville romaine presque intégralement conservée.",
+  "sources": [
+    {
+      "source": "Culture.pdf p. 31",
+      "text": "Le site de Dougga Le site archéologique de Dougga est un des plus spectaculaires de Tunisie. Ses vestiges entourés d’oliviers s’étagent en haut d’une falaise sur un plateau doucement incliné ; sur 70 hectares, ils dessinent les contours d’une ville romaine presque intégralement conservée. Ancienne ville royale numide, l’antique Thugga s’est parée à l’époque romaine de monuments somptueux : le capitole, dont le fronton porte un bas-relief figurant l’apothéose de l’empereur Antonin, le théâtre de 3 500 places, le temple de Junon Caelestis entouré d’un portique semi-circulaire, où se perpétuait"
+    }
+  ],
+  "trace": [
+    {
+      "outil": "documents",
+      "résultats": [
+        {
+          "id": 14,
+          "source": "Culture",
+          "page": 31,
+          "text": "Le site de Dougga Le site archéologique de Dougga est un des plus spectaculaires de Tunisie. Ses vestiges entourés d’oliviers s’étagent en haut d’une falaise sur un plateau doucement incliné ; sur 70 hectares, ils dessinent les contours d’une ville romaine presque intégralement conservée. Ancienne ville royale numide, l’antique Thugga s’est parée à l’époque romaine de monuments somptueux : le capitole, dont le fronton porte un bas-relief figurant l’apothéose de l’empereur Antonin, le théâtre de 3 500 places, le temple de Junon Caelestis entouré d’un portique semi-circulaire, où se perpétuait",
+          "score": 0.8010182345361936
+        },
+        {
+          "id": 11,
+          "source": "Culture",
+          "page": 30,
+          "text": "présente dans une scénographie moderne de nombreuses informations sur les Numides, civilisation antique autochtone qui s’est développée au contact de Carthage. On a en effet découvert sur le site les restes d’un temple dédié au roi numide Massinissa. Au Kef, le musée des Arts et traditions populaires occupe un magnifique édifice religieux du 18e siècle ; il est une mine d’informations sur la tradition équestre, les costumes et les bijoux du Nord-Ouest, ou encore le mode de vie sous les tentes bédouines. Parmi les nombreux sites romains, Dougga est un des plus spectaculaires (voir ci-contre).",
+          "score": 0.736125659766598
+        },
+        {
+          "id": 12,
+          "source": "Culture",
+          "page": 30,
+          "text": "bédouines. Parmi les nombreux sites romains, Dougga est un des plus spectaculaires (voir ci-contre). Bulla Regia est remarquable par ses maisons disposant de pièces souterraines à l’abri de la chaleur ; Chemtou, par ses carrières de marbre ; Makthar, par son arc de triomphe et ses dolmens préromains. L’Antiquité tardive est bien représentée par Sbeïtla (capitole à trois temples distincts, cuve baptismale mosaïquée) et par Haïdra, dont la citadelle byzantine contenait deux églises. Visitez aussi la citadelle ottomane du Kef et le Fort génois de Tabarka, construit au 16e siècle pour contrôler",
+          "score": 0.7025433491662558
+        },
+        {
+          "id": 9,
+          "source": "Culture",
+          "page": 30,
+          "text": "De Dougga à Sbeïtla 1 Tapis bédouin. 2 Mausolée numide de Dougga. 3 Kasbah ottomane du Kef. Eloignées des grands centres urbains, ces régions sont marquées par la culture bédouine. On peut admirer les couvertures tissées à la main, d’une finesse remarquable, et les épais tapis des nomades, les gtifs, semés de motifs géométriques aux couleurs éclatantes. A Sejnane, dans les collines proches de la mer, les potières sont particulièrement habiles et créatives ; leur poterie est modelée à la main, sans tour de potier. Artisanat et traditions La Tunisie chrétienne. Le christianisme d’Afrique est",
+          "score": 0.7009682431797157
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "entrée": 740,
+    "sortie": 50,
+    "appels": 1,
+    "secondes": 31.99
+  },
+  "historique": [],
+  "date": "2027-01-01T09:42:40.459831+01:00"
+}

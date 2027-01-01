@@ -1,0 +1,59 @@
+{
+  "question": "Recherche sur le Web le site officiel du Festival international de Carthage. Quel est son domaine ?",
+  "mode": "agent",
+  "answer": "Le domaine du Festival international de Carthage est celui de la musique, du théâtre et de la danse, avec des événements se déroulant notamment au Théâtre romain de Carthage et au Théâtre municipal de Tunis [2, 3, 4]. Il s'agit d'un festival annuel qui comprend également des spectacles de comédie et des soirées [3].",
+  "sources": [
+    {
+      "source": "2027-01-01 · Festival international de carthage: FIC 2026",
+      "url": "https://festivaldecarthage.tn/",
+      "text": "Programme et Billetteries · ACTUALITÉS · Médiathèques · VIDÉOS · LES SPONSORS · POINTS DE VENTE. Les points de vente des tickets . Théâtre romain de Carthage ."
+    },
+    {
+      "source": "2027-01-01 · Festival international de Carthage - Teskerti",
+      "url": "https://teskerti.tn/category/festival-international-de-carthage",
+      "text": "Festival international de Carthage · Toutes les catégories (6) · Théâtre municipal de Tunis · Spectacle · Soirée Réveillon · Les Accusés du Rire · The Comedy ..."
+    },
+    {
+      "source": "2027-01-01 · Festival Int. de Carthage - Instagram",
+      "url": "https://www.instagram.com/carthage.festival/?hl=fr",
+      "text": "Le compte officiel du Festival International de Carthage - الحساب الرسمي لمهرجان قرطاج الدولي · في سهرة ..."
+    }
+  ],
+  "trace": [
+    {
+      "tour": 1,
+      "outil": "web",
+      "requête": "site officiel Festival international de Carthage",
+      "résultats": [
+        {
+          "source": "2027-01-01 · Festival international de Carthage - Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Festival_international_de_Carthage",
+          "text": "Le Festival international de Carthage (arabe : مهرجان قرطاج الدولي) est un festival annuel de musique, théâtre et danse, ayant lieu aux mois de juillet et ..."
+        },
+        {
+          "source": "2027-01-01 · Festival international de carthage: FIC 2026",
+          "url": "https://festivaldecarthage.tn/",
+          "text": "Programme et Billetteries · ACTUALITÉS · Médiathèques · VIDÉOS · LES SPONSORS · POINTS DE VENTE. Les points de vente des tickets . Théâtre romain de Carthage ."
+        },
+        {
+          "source": "2027-01-01 · Festival international de Carthage - Teskerti",
+          "url": "https://teskerti.tn/category/festival-international-de-carthage",
+          "text": "Festival international de Carthage · Toutes les catégories (6) · Théâtre municipal de Tunis · Spectacle · Soirée Réveillon · Les Accusés du Rire · The Comedy ..."
+        },
+        {
+          "source": "2027-01-01 · Festival Int. de Carthage - Instagram",
+          "url": "https://www.instagram.com/carthage.festival/?hl=fr",
+          "text": "Le compte officiel du Festival International de Carthage - الحساب الرسمي لمهرجان قرطاج الدولي · في سهرة ..."
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "entrée": 952,
+    "sortie": 150,
+    "appels": 2,
+    "secondes": 57.52
+  },
+  "historique": [],
+  "date": "2027-01-01T09:49:51.242735+01:00"
+}

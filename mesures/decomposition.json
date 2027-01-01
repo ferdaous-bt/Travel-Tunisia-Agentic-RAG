@@ -1,0 +1,89 @@
+[
+  {
+    "question": "Quelle superficie couvre Dougga et en quelle année la Grande Mosquée de Kairouan a-t-elle été reconstruite ?",
+    "top4": [
+      {
+        "id": 21,
+        "page": 35,
+        "source": "Culture",
+        "score": 0.7739
+      },
+      {
+        "id": 19,
+        "page": 34,
+        "source": "Culture",
+        "score": 0.7405
+      },
+      {
+        "id": 17,
+        "page": 34,
+        "source": "Culture",
+        "score": 0.7225
+      },
+      {
+        "id": 18,
+        "page": 34,
+        "source": "Culture",
+        "score": 0.7078
+      }
+    ]
+  },
+  {
+    "question": "Quelle superficie couvre Dougga ?",
+    "top4": [
+      {
+        "id": 9,
+        "page": 30,
+        "source": "Culture",
+        "score": 0.6907
+      },
+      {
+        "id": 14,
+        "page": 31,
+        "source": "Culture",
+        "score": 0.6686
+      },
+      {
+        "id": 12,
+        "page": 30,
+        "source": "Culture",
+        "score": 0.6556
+      },
+      {
+        "id": 25,
+        "page": 18,
+        "source": "Sahara",
+        "score": 0.6362
+      }
+    ]
+  },
+  {
+    "question": "En quelle année la Grande Mosquée de Kairouan a-t-elle été reconstruite  ?",
+    "top4": [
+      {
+        "id": 21,
+        "page": 35,
+        "source": "Culture",
+        "score": 0.8198
+      },
+      {
+        "id": 19,
+        "page": 34,
+        "source": "Culture",
+        "score": 0.7597
+      },
+      {
+        "id": 17,
+        "page": 34,
+        "source": "Culture",
+        "score": 0.7406
+      },
+      {
+        "id": 18,
+        "page": 34,
+        "source": "Culture",
+        "score": 0.7314
+      }
+    ]
+  }
+]

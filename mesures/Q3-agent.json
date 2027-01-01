@@ -1,0 +1,32 @@
+{
+  "question": "Quels hôtels du catalogue à Tozeur coûtent moins de 150 DT ?",
+  "mode": "agent",
+  "answer": "Catalogue fictif (DT) — nom : Oasis Azur, prix : 120 ; nom : Dar Palmeraie, prix : 95",
+  "sources": [
+    {
+      "source": "Catalogue fictif · tourisme.db · DT",
+      "text": "nom : Oasis Azur, prix : 120 ; nom : Dar Palmeraie, prix : 95"
+    }
+  ],
+  "trace": [
+    {
+      "tour": 1,
+      "outil": "sql",
+      "requête": "SELECT h.nom, h.prix FROM hotels h JOIN destinations d ON d.id=h.destination_id WHERE d.nom='Tozeur' AND h.prix<150",
+      "résultats": [
+        {
+          "source": "Catalogue fictif · tourisme.db · DT",
+          "text": "nom : Oasis Azur, prix : 120 ; nom : Dar Palmeraie, prix : 95"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "entrée": 467,
+    "sortie": 101,
+    "appels": 1,
+    "secondes": 16.5
+  },
+  "historique": [],
+  "date": "2027-01-01T09:47:43.065639+01:00"
+}

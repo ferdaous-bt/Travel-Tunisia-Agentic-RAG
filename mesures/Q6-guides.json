@@ -1,0 +1,54 @@
+{
+  "question": "Selon les guides, en quelle année la Grande Mosquée de Kairouan a-t-elle été reconstruite ? Ajoute le nom et le prix de l’hôtel le moins cher du catalogue à Kairouan et trouve sur le Web le domaine officiel du Festival international de Carthage.",
+  "mode": "guides",
+  "answer": "La Grande Mosquée de Kairouan a été reconstruite en 836 [1]. L'hôtel le moins cher du catalogue de Kairouan est l'Hotel Kairouan [remarque : prix SQL fictif]. Le domaine officiel du Festival international de Carthage est : www.carthagefestival.tn [3]. references=[1,3]",
+  "sources": [
+    {
+      "source": "Culture.pdf p. 35 · extrait 21",
+      "score": 0.786,
+      "text": "La Grande mosquée de Kairouan Une salle de prière à toiture plate, soutenue par une forêt de colonnes et d’arcades, et une coupole mettant en valeur le mihrab, niche indiquant la direction sacrée de la Mecque : la Grande Mosquée de Kairouan a servi de prototype à de nombreuses mosquées construites ultérieurement dans l’Occident musulman, jusqu’en Andalousie. Son architecture sobre et puissante date de 836, année où fut reconstruite la mosquée initiale fondée en 670. Elle contient des trésors comme un revêtement de céramique à reflets métalliques, en provenance de Bagdad, ainsi qu’une chaire à"
+    },
+    {
+      "source": "Culture.pdf p. 34 · extrait 19",
+      "score": 0.764,
+      "text": "monuments médiévaux et sa Grande Mosquée (voir p. 33). Admirez également les bassins des Aghlabides, remarquable système hydraulique du 9e siècle, et la zaouïa de Sidi Sahbi (“mosquée du Barbier”), un ravissant édifice du 17e siècle. La médina de Sousse a conservé ses remparts, sa mosquée, son ribat et sa kasbah du haut Moyen Age. Visitez également la porte monumentale et la mosquée fatimides de Mahdia, le grand ribat de Monastir et l’amphithéâtre d’El Jem (3e siècle), témoin d’un savoir-faire architectural romain à son apogée. que voir ? Paul Klee en Tunisie. C’est à Kairouan que le jeune"
+    }
+  ],
+  "trace": [
+    {
+      "tour": 1,
+      "outil": "documents",
+      "requête": "Selon les guides, en quelle année la Grande Mosquée de Kairouan a-t-elle été reconstruite ? Ajoute le nom et le prix de l’hôtel le moins cher du catalogue à Kairouan et trouve sur le Web le domaine officiel du Festival international de Carthage.",
+      "résultats": [
+        {
+          "source": "Culture.pdf p. 35 · extrait 21",
+          "score": 0.786,
+          "text": "La Grande mosquée de Kairouan Une salle de prière à toiture plate, soutenue par une forêt de colonnes et d’arcades, et une coupole mettant en valeur le mihrab, niche indiquant la direction sacrée de la Mecque : la Grande Mosquée de Kairouan a servi de prototype à de nombreuses mosquées construites ultérieurement dans l’Occident musulman, jusqu’en Andalousie. Son architecture sobre et puissante date de 836, année où fut reconstruite la mosquée initiale fondée en 670. Elle contient des trésors comme un revêtement de céramique à reflets métalliques, en provenance de Bagdad, ainsi qu’une chaire à"
+        },
+        {
+          "source": "Culture.pdf p. 34 · extrait 17",
+          "score": 0.779,
+          "text": "Le musée de Raqqada (Kairouan) présente des pièces médiévales de grande valeur : céramiques à reflets métalliques, manuscrits dont le célèbre Coran bleu… Sousse possède un musée archéologique de premier plan avec des mosaïques romaines exceptionnelles. Visitez aussi le musée et la reconstitution d’une villa romaine à El Jem, ainsi que les musées des Arts et traditions populaires de Sousse, Monastir et Mahdia. Musées De Kairouan à El Jem 1 Tapis de Kairouan. 2 Le Coran bleu (musée de Raqqada). 3 Mahdia. Kairouan est célèbre pour ses tapis à points noués au nœud de Gördes, et aux décors proches"
+        },
+        {
+          "source": "Culture.pdf p. 34 · extrait 19",
+          "score": 0.764,
+          "text": "monuments médiévaux et sa Grande Mosquée (voir p. 33). Admirez également les bassins des Aghlabides, remarquable système hydraulique du 9e siècle, et la zaouïa de Sidi Sahbi (“mosquée du Barbier”), un ravissant édifice du 17e siècle. La médina de Sousse a conservé ses remparts, sa mosquée, son ribat et sa kasbah du haut Moyen Age. Visitez également la porte monumentale et la mosquée fatimides de Mahdia, le grand ribat de Monastir et l’amphithéâtre d’El Jem (3e siècle), témoin d’un savoir-faire architectural romain à son apogée. que voir ? Paul Klee en Tunisie. C’est à Kairouan que le jeune"
+        },
+        {
+          "source": "Culture.pdf p. 20 · extrait 4",
+          "score": 0.746,
+          "text": "Selon vos centres d’intérêt, visitez le musée océanographique de Carthage (techniques de pêche, collection d’oiseaux naturalisés…) ou le musée des instruments de musique du palais Ennajma Ezzahra, à Sidi Bou Saïd. La Carthage punique a laissé de fragiles vestiges : les quartiers d’habitation Magon et Hannibal, les Ports puniques. Les ruines romaines montrent l’opulence de la cité : les Thermes d’Antonin, dont la grande salle avait une hauteur de 30 mètres, les citernes d’une capacité de 60 000 m3, l’église Damous el-Karita qui était la plus grande d’Afrique… La médina de Tunis compte un"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "entrée": 944,
+    "sortie": 102,
+    "appels": 1,
+    "secondes": 27.65
+  },
+  "historique": [],
+  "date": "2027-01-01T09:55:03.612973+01:00"
+}

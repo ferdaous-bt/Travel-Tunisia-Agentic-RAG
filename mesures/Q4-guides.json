@@ -1,0 +1,59 @@
+{
+  "question": "Recherche sur le Web le site officiel du Festival international de Carthage. Quel est son domaine ?",
+  "mode": "guides",
+  "answer": "Le domaine du Festival international de Carthage est la culture, plus précisément un festival panafricain datant de 1966, incluant la danse contemporaine, la musique et le cinéma [1]. Il est associé à la découverte des civilisations numides et romaines présentes sur le territoire tunisien, notamment à travers des musées et des sites archéologiques comme Dougga [1, 2, 4].",
+  "sources": [
+    {
+      "source": "Culture.pdf p. 20 · extrait 3",
+      "score": 0.696,
+      "text": "danse contemporaine, la musique ainsi que le cinéma, consacré par un festival panafricain datant de 1966. Tunis abrite un des plus grands musées de Méditerranée, le musée du Bardo (voir ci-contre). Visitez aussi le musée de la céramique Sidi Qacem Jellizi, dédié à un maître céramiste du 15e siècle, et le musée des Arts et traditions populaires, aménagé dans le palais Dar Ben Abdallah. A Carthage, le musée archéologique détient des pièces exceptionnelles : sarcophage sculpté, statuette du dieu Baal… Selon vos centres d’intérêt, visitez le musée océanographique de Carthage (techniques de pêche,"
+    },
+    {
+      "source": "Culture.pdf p. 30 · extrait 11",
+      "score": 0.692,
+      "text": "présente dans une scénographie moderne de nombreuses informations sur les Numides, civilisation antique autochtone qui s’est développée au contact de Carthage. On a en effet découvert sur le site les restes d’un temple dédié au roi numide Massinissa. Au Kef, le musée des Arts et traditions populaires occupe un magnifique édifice religieux du 18e siècle ; il est une mine d’informations sur la tradition équestre, les costumes et les bijoux du Nord-Ouest, ou encore le mode de vie sous les tentes bédouines. Parmi les nombreux sites romains, Dougga est un des plus spectaculaires (voir ci-contre)."
+    },
+    {
+      "source": "Culture.pdf p. 31 · extrait 14",
+      "score": 0.676,
+      "text": "Le site de Dougga Le site archéologique de Dougga est un des plus spectaculaires de Tunisie. Ses vestiges entourés d’oliviers s’étagent en haut d’une falaise sur un plateau doucement incliné ; sur 70 hectares, ils dessinent les contours d’une ville romaine presque intégralement conservée. Ancienne ville royale numide, l’antique Thugga s’est parée à l’époque romaine de monuments somptueux : le capitole, dont le fronton porte un bas-relief figurant l’apothéose de l’empereur Antonin, le théâtre de 3 500 places, le temple de Junon Caelestis entouré d’un portique semi-circulaire, où se perpétuait"
+    }
+  ],
+  "trace": [
+    {
+      "tour": 1,
+      "outil": "documents",
+      "requête": "Recherche sur le Web le site officiel du Festival international de Carthage. Quel est son domaine ?",
+      "résultats": [
+        {
+          "source": "Culture.pdf p. 20 · extrait 3",
+          "score": 0.696,
+          "text": "danse contemporaine, la musique ainsi que le cinéma, consacré par un festival panafricain datant de 1966. Tunis abrite un des plus grands musées de Méditerranée, le musée du Bardo (voir ci-contre). Visitez aussi le musée de la céramique Sidi Qacem Jellizi, dédié à un maître céramiste du 15e siècle, et le musée des Arts et traditions populaires, aménagé dans le palais Dar Ben Abdallah. A Carthage, le musée archéologique détient des pièces exceptionnelles : sarcophage sculpté, statuette du dieu Baal… Selon vos centres d’intérêt, visitez le musée océanographique de Carthage (techniques de pêche,"
+        },
+        {
+          "source": "Culture.pdf p. 30 · extrait 11",
+          "score": 0.692,
+          "text": "présente dans une scénographie moderne de nombreuses informations sur les Numides, civilisation antique autochtone qui s’est développée au contact de Carthage. On a en effet découvert sur le site les restes d’un temple dédié au roi numide Massinissa. Au Kef, le musée des Arts et traditions populaires occupe un magnifique édifice religieux du 18e siècle ; il est une mine d’informations sur la tradition équestre, les costumes et les bijoux du Nord-Ouest, ou encore le mode de vie sous les tentes bédouines. Parmi les nombreux sites romains, Dougga est un des plus spectaculaires (voir ci-contre)."
+        },
+        {
+          "source": "Culture.pdf p. 20 · extrait 4",
+          "score": 0.692,
+          "text": "Selon vos centres d’intérêt, visitez le musée océanographique de Carthage (techniques de pêche, collection d’oiseaux naturalisés…) ou le musée des instruments de musique du palais Ennajma Ezzahra, à Sidi Bou Saïd. La Carthage punique a laissé de fragiles vestiges : les quartiers d’habitation Magon et Hannibal, les Ports puniques. Les ruines romaines montrent l’opulence de la cité : les Thermes d’Antonin, dont la grande salle avait une hauteur de 30 mètres, les citernes d’une capacité de 60 000 m3, l’église Damous el-Karita qui était la plus grande d’Afrique… La médina de Tunis compte un"
+        },
+        {
+          "source": "Culture.pdf p. 31 · extrait 14",
+          "score": 0.676,
+          "text": "Le site de Dougga Le site archéologique de Dougga est un des plus spectaculaires de Tunisie. Ses vestiges entourés d’oliviers s’étagent en haut d’une falaise sur un plateau doucement incliné ; sur 70 hectares, ils dessinent les contours d’une ville romaine presque intégralement conservée. Ancienne ville royale numide, l’antique Thugga s’est parée à l’époque romaine de monuments somptueux : le capitole, dont le fronton porte un bas-relief figurant l’apothéose de l’empereur Antonin, le théâtre de 3 500 places, le temple de Junon Caelestis entouré d’un portique semi-circulaire, où se perpétuait"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "entrée": 861,
+    "sortie": 119,
+    "appels": 1,
+    "secondes": 19.18
+  },
+  "historique": [],
+  "date": "2027-01-01T09:48:53.672653+01:00"
+}

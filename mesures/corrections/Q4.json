@@ -1,0 +1,47 @@
+{
+  "question": "Recherche sur le Web le site officiel du Festival international de Carthage. Quel est son domaine ?",
+  "mode": "agent",
+  "answer": "Sites retrouvés sur le Web — festivaldecarthage.tn.",
+  "sources": [
+    {
+      "source": "2027-01-01 · FIC 2026 - Festival international de carthage",
+      "url": "https://festivaldecarthage.tn/",
+      "text": "Elissa fait son grand retour à Carthage dans le cadre de la 60ème édition, après 17 ans d'absence نبيهة كراولي صوت النساء في عيدهن Concert de Nabiha Karaouli à Carthage : célébrer la fête de la femme tunisienne en musique Facebook Festival International de Carthage FIC TWITTER"
+    }
+  ],
+  "trace": [
+    {
+      "tour": 1,
+      "outil": "web",
+      "requête": "Festival international de Carthage. Quel est son domaine site officiel",
+      "résultats": [
+        {
+          "source": "2027-01-01 · Festival international de Carthage — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Festival_international_de_Carthage",
+          "text": "Le Festival international de Carthage (arabe : مهرجان قرطاج الدولي) est un festival annuel de musique, théâtre et danse, ayant lieu aux mois de juillet et août, depuis 1964, dans la ville côtière de Carthage (Tunisie)."
+        },
+        {
+          "source": "2027-01-01 · International Festival of Carthage - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/International_Festival_of_Carthage",
+          "text": "The International Festival of Carthage (Arabic: مهرجان قرطاج الدولي) is an annual music festival taking place in July and August since 1964 in the coastal city of Carthage (Tunisia)."
+        },
+        {
+          "source": "2027-01-01 · FIC 2026 - Festival international de carthage",
+          "url": "https://festivaldecarthage.tn/",
+          "text": "Elissa fait son grand retour à Carthage dans le cadre de la 60ème édition, après 17 ans d'absence نبيهة كراولي صوت النساء في عيدهن Concert de Nabiha Karaouli à Carthage : célébrer la fête de la femme tunisienne en musique Facebook Festival International de Carthage FIC TWITTER"
+        },
+        {
+          "source": "2027-01-01 · Tunisie: 60e Festival International de Carthage - Ouverture de la vente ...",
+          "url": "https://fr.allafrica.com/stories/202607100177.html",
+          "text": "La direction du Festival International de Carthage (FIC) a annoncé jeudi après-midi sur sa page Facebook officielle l'ouverture des points de vente et de la billetterie électronique pour la 60e ..."
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "entrée": 379,
+    "sortie": 49,
+    "appels": 1,
+    "secondes": 24.33
+  }
+}
